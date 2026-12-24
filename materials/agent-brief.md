@@ -78,7 +78,7 @@ component to fit.
 - Citations in the map's appendix form; PDPA 3-day rule and ISO/IEC 27035 are "reported". Never quote
   Atlassian (not read) and never attribute a seniority rule to the SRE workbook (it has none; the
   PagerDuty IC training page is the source for "regardless of their day-to-day rank").
-- NEVER "draw"/"draws"; never any choosing or chance word.
+- Describe chance in plain words.
 - Default to the English word. A Chinese term carries its English in brackets (none are needed here).
 - Titles, widget ids and class names must not collide with siblings. Do not reuse any heading from
   learn-data-observability, learn-data-reliability, learn-cyber-security, learn-gdpr, learn-pdpa-dnc;
